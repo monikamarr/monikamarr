@@ -1,33 +1,42 @@
-## Hi - thanks for being here!
+# Hi, I'm Monika.
 
+I'm a software engineer based in the San Francisco Bay Area,
+with a particular interest in applied AI, backend development,
+and data engineering.
 
+I like figuring out how things work, automating things that
+probably should have been automated a long time ago, and
+building tools that people actually want to use.
 
-Welcome to my GitHub profile! I'm Monika and I study Computer Science with specialization in AI at Georgia Tech. I'm passionate about coding, problem-solving, and creating innovative solutions. Feel free to explore my projects and contributions.
+Previously, I worked at Wells Fargo building enterprise
+applications, data pipelines, and AI-powered automation.
+I'm currently pursuing my master's in Computer Science at
+Georgia Tech.
 
-How to reach me: You can connect with me on [LinkedIn](https://www.linkedin.com/in/monika-marek).
+### What I'm working on
 
+- Building applications with LLMs and AI agents
+- Exploring machine learning and its applications in financial markets
+- Getting better at designing reliable, scalable software
 
+### Technologies I work with
 
-## Technical Skills
+**Languages:** Python, SQL, JavaScript, C, C++, Kotlin  
+**Backend:** Django, Django REST Framework, Node.js, Express  
+**Frontend:** React, HTML, CSS  
+**Data & ML:** Pandas, NumPy, Scikit-learn, Power BI  
+**Tools:** Git, Linux, Azure, Power Platform, Postman
 
-- Python
-- JavaScript 
-- Node.js
-- Express.js 
-- React.js
-- NPM
-- HTML 
-- CSS 
-- Bootstrap 
-- SQL
-- RESTful API
-- Azure
-- TCP/IP protocols
-- LAN/WAN configurations and protocols
-- Data Structures and Algorithms
-- Git
-- Microsoft Power Platforms, Dataverse
+### A little more about me
 
+I grew up in a small village in Poland, lived in Spain,
+and eventually made my way to California. I speak three
+languages and have a tendency to pick up new hobbies faster
+than I can master them.
 
+Outside of programming, I'm usually lifting weights, running,
+snowboarding, reading, or, most recently, learning how to knit.
 
-Thank you for visiting my GitHub profile! Feel free to explore my projects and connect with me. I'm excited to continue learning, collaborating, and contributing to the world of technology.
+---
+
+[LinkedIn](https://www.linkedin.com/in/monika-marek/)
