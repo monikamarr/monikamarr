@@ -39,4 +39,4 @@ snowboarding, reading, or, most recently, learning how to knit.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/monika-marek/)
+[LinkedIn](https://www.linkedin.com/in/monika-marek/) [Portfolio](https://monikamarr.github.io/)
